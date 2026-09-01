@@ -4,12 +4,12 @@
 
 ## 软件简介
 
-Bettbox 是一款基于新一代高性能内核开发的网络通用代理客户端。软件完美支持 VLESS、Trojan、Hysteria2 及 TUIC 等多种主流加密协议，主打低内存损耗与疾速连接响应。内置智能规则分流、节点自动测速与网络安全防护功能，完美适配多终端环境，是为您提供隐私安全保障与全场景网络加速的智能专家。
+V2rayU 是一款基于 Swift 语言开发的 macOS 图形化代理客户端。与许多使用 Electron 框架（如 Clash for Windows）的跨平台软件不同，V2rayU 采用了原生开发方式，这使得它在 macOS 上拥有极低的资源占用和极高的响应速度。它完全集成在系统菜单栏中，是追求极致简洁体验的 Mac 用户之首选。
 
 ## 官网下载
 
-- [Bettbox GitHub 下载](https://github.com/appshubcc/Bettbox/releases)
-- [Bettbox 官网下载](https://getbettbox.org/bettbox-download/)
+- [V2rayU GitHub 下载](https://github.com/yanue/V2rayU/releases)
+- [V2rayU 官网下载](https://v2rayu.org/v2rayu-download/)
 
 ## 订阅节点
 
@@ -62,6 +62,6 @@ Bettbox 是一款基于新一代高性能内核开发的网络通用代理客户
 
 ## 参考资源
 
-- [Bettbox](https://getbettbox.org/?utm_source=github&utm_medium=clashwallcom)
+- [V2rayU](https://v2rayu.org/?utm_source=github&utm_medium=clashwallcom)
 
 *V2rayU 科学上网技术与资源下载*
