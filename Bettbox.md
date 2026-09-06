@@ -46,33 +46,33 @@ Bettbox 是一款基于新一代高性能内核开发的网络通用代理客户
 
 在获得节点订阅地址链接之后，点击界面左侧菜单【配置】，点击右下角【添加配置】按钮，如下图所示。
 
-![alt](url)
+![Bettbox 添加配置](https://github.com/user-attachments/assets/96f22e46-4b7c-4016-9029-b5d3e1e67d9a)
 
 然后在右侧滑出的菜单中点击选择【URL 通过URL获取配置文件】如下图所示。
 
-![alt](url)
+![Bettbox 通过URL获取配置文件](https://github.com/user-attachments/assets/768f795b-30b2-47cd-ba20-a41366334b56)
 
 在弹出的窗口中输入【名称】及粘贴节点订阅地址到【URL】处即可，勾选【自动更新】，最后点击保存，如下图所示。
 
-![alt](url)
+![Bettbox 从URL导入配置文件](https://github.com/user-attachments/assets/5f74db42-705a-4e96-b90e-7ba36ae8a2bd)
 
 #### 成功导入节点配置
 
 成功导入节点配置文件后如下图所示，然后点击配置文件启用该配置文件。
 
-![alt](url)
+![Bettbox 成功导入配置文件](https://github.com/user-attachments/assets/6ec88718-6d47-4665-b3eb-8872922ef0d7)
 
 #### 选择代理节点
 
 在添加完订阅地址之后，需要选择一个代理节点使用，点击软件左侧菜单代理，然后选择任意节点即可，如下图所示，其中最右下角的图标为延迟测试，可以先进行延迟测试，数值越小代表速度越快。
 
-![alt](url)
+![Bettbox 选择代理节点](https://github.com/user-attachments/assets/615c8341-8bad-4b0a-bc28-4aa3330dfb3f)
 
 ### 启用代理
 
 启用系统代理，需要点击软件左侧菜单【首页】选项卡，找到系统代理开关，出站模式选择规则即可，最后点击右上角图标开启代理。
 
-![alt](url)
+![Bettbox 启用代理](https://github.com/user-attachments/assets/0b5696cf-1ba2-4e2e-b02a-7648f33b5f87)
 
 #### 出站模式
 
