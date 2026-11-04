@@ -1,60 +1,18 @@
-<div align="center">
-  <a href="https://github.com/clashwallcom/Clash" title="Clash科学上网技术与资源下载">
-<img width="150" height="150" alt="Clash" src="https://github.com/user-attachments/assets/aac7962f-70f4-4fab-ad5a-59dbadf6ba07" />
+# 科学上网客户端怎么选（Clash 这一支）
 
-  </a>
-  <h1>Clash科学上网技术与资源下载</h1>
-  <p>
-    <b>Clash全平台科学上网技术与资源下载 | Windows / macOS / Android / iOS / Linux / OpenWRT</b>
-  </p>
-  <p>
-    <img src="https://img.shields.io/badge/Platform-Win%20%7C%20Mac%20%7C%20iOS%20%7C%20Android%20%7C%20Linux-blue.svg" alt="Platform">
-    <img src="https://img.shields.io/badge/Ecosystem-Clash%20%7C%20Mihomo%20%7C%20Sing--box%20%7C%20Xray-orange.svg" alt="Ecosystem">
-  </p>
-</div>
+先别搜「下载」把页面刷乱。按问题往下走：
 
-如果你觉得这个项目对你有帮助，欢迎点右上角的**Star**⭐ 支持一下！
+- **只用 Windows / Mac 桌面？** → [Clash Verge Rev](https://github.com/clashwallcom/Clash/wiki/Clash-Verge-Rev)（想换皮再看 FlClash）  
+- **通勤只带安卓？** → [Clash Meta for Android](https://github.com/clashwallcom/Clash/wiki/Clash-Meta-For-Android)  
+- **手机电脑都要、还想长得像？** → [FlClash](https://github.com/clashwallcom/Clash/wiki/FlClash)  
+- **苹果手机也要？** → [Clash Mi](https://github.com/clashwallcom/Clash/wiki/Clash-Mi) / [Karing](https://github.com/clashwallcom/Clash/wiki/Karing)  
+- **Mac 只想菜单栏？** → [ClashX Meta](https://github.com/clashwallcom/Clash/wiki/ClashX-Meta)
 
+停更清单（能装别依赖）：Clash for Windows、Clash Verge、Clash for Android、ClashX——侧栏有备份说明。
 
-## :computer: Clash下载总览 (含备份仓库下载本地下载)
-
-| 客户端                    | 维护状态 | Windows | macOS | Linux | iOS | Android | 仓库 | 教程 |
-|------------------------|------|---------|-------|-------|-----|---------|----|----|
-| [Bettbox](https://getbettbox.org/?utm_source=github&utm_medium=clashwallcom) | :green_circle:    | :white_check_mark:       | :white_check_mark:     | :white_check_mark:     | :x:   | :white_check_mark:       | [官方](https://github.com/appshubcc/Bettbox/releases) | [教程](https://getbettbox.org/?utm_source=github&utm_medium=clashwallcom) |
-| [Clash for Android](https://clashforandroid.org/?utm_source=github&utm_medium=clashwallcom)      | :red_circle:    | :x:       | :x:     | :x:     | :x:   | :white_check_mark:       | [备份](https://github.com/clashwallcom/Clash-for-Android) | [教程](https://clashforandroid.org/?utm_source=github&utm_medium=clashwallcom) |
-| [Clash for Windows](https://clashforwindows.org/?utm_source=github&utm_medium=clashwallcom)      | :red_circle:    | :white_check_mark:       | :white_check_mark:     | :white_check_mark:     | :x:   | :x:       | [备份](https://github.com/clashwallcom/Clash-for-Windows) | [教程](https://clashforwindows.org/?utm_source=github&utm_medium=clashwallcom) |
-| [Clash Meta for Android](https://clashmetaforandroid.org/?utm_source=github&utm_medium=clashwallcom) | :green_circle:    | :x:       | :x:     | :x:     | :x:   | :white_check_mark:       | [官方](https://github.com/MetaCubeX/ClashMetaForAndroid/releases) | [教程](https://clashmetaforandroid.org/?utm_source=github&utm_medium=clashwallcom) |
-| [Clash Mi](https://clash-mi.org/?utm_source=github&utm_medium=clashwallcom)               | :green_circle:    | :white_check_mark:       | :white_check_mark:     | :white_check_mark:     | :white_check_mark:   | :white_check_mark:       | [官方](https://github.com/KaringX/clashmi/releases) | [教程](https://clash-mi.org/?utm_source=github&utm_medium=clashwallcom) |
-| [Clash Nyanpasu](https://clashnyanpasu.org/?utm_source=github&utm_medium=clashwallcom)         | :green_circle:    | :white_check_mark:       | :white_check_mark:     | :white_check_mark:     | :x:   | :x:       | [官方](https://github.com/LibNyanpasu/clash-nyanpasu/releases) | [教程](https://clashnyanpasu.org/?utm_source=github&utm_medium=clashwallcom) |
-| [Clash Party](https://clash-party.org/?utm_source=github&utm_medium=clashwallcom)            | :green_circle:    | :white_check_mark:       | :white_check_mark:     | :white_check_mark:     | :x:   | :x:       | [官方](https://github.com/mihomo-party-org/clash-party/releases) | [教程](https://clash-party.org/?utm_source=github&utm_medium=clashwallcom) |
-| [Clash Verge](https://clashverge.org/?utm_source=github&utm_medium=clashwallcom)            | :red_circle:    | :white_check_mark:       | :white_check_mark:     | :white_check_mark:     | :x:   | :x:       | [官方](https://github.com/zzzgydi/clash-verge/releases) | [教程](https://clashverge.org/?utm_source=github&utm_medium=clashwallcom) |
-| [Clash Verge Rev](https://clashvergerev.org/?utm_source=github&utm_medium=clashwallcom)        | :green_circle:    | :white_check_mark:       | :white_check_mark:     | :white_check_mark:     | :x:   | :x:       | [官方](https://github.com/clash-verge-rev/clash-verge-rev/releases) | [教程](https://clashvergerev.org/?utm_source=github&utm_medium=clashwallcom) |
-| [ClashN](https://getclashn.org/?utm_source=github&utm_medium=clashwallcom)                 | :red_circle:    | :white_check_mark:       | :x:     | :x:     | :x:   | :x:       | [官方](https://github.com/2dust/clashN/releases) | [教程](https://getclashn.org/?utm_source=github&utm_medium=clashwallcom) |
-| [ClashBox](https://clashbox.org/?utm_source=github&utm_medium=clashwallcom) | :green_circle:    | :x:       | :x:     | :x:     | :x:   | :white_check_mark:       | [官方](https://github.com/xiaobaigroup/ClashBox/releases) | [教程](https://clashbox.org/?utm_source=github&utm_medium=clashwallcom) |
-| [ClashX](https://clashx.org/?utm_source=github&utm_medium=clashwallcom)                 | :red_circle:    | :x:       | :white_check_mark:     | :x:     | :x:   | :x:       | [备份](https://github.com/clashwallcom/ClashX) | [教程](https://clashx.org/?utm_source=github&utm_medium=clashwallcom) |
-| [ClashX Meta](https://clashxmeta.org/?utm_source=github&utm_medium=clashwallcom)            | :green_circle:    | :x:       | :white_check_mark:     | :x:     | :x:   | :x:       | [官方](https://github.com/MetaCubeX/ClashX.Meta/releases) | [教程](https://clashxmeta.org/?utm_source=github&utm_medium=clashwallcom) |
-| [FlClash](https://getflclash.org/?utm_source=github&utm_medium=clashwallcom)                | :green_circle:    | :white_check_mark:       | :white_check_mark:     | :white_check_mark:     | :x:   | :white_check_mark:       | [官方](https://github.com/chen08209/FlClash/releases) | [教程](https://getflclash.org/?utm_source=github&utm_medium=clashwallcom) |
-| [Hiddify](https://gethiddify.org/?utm_source=github&utm_medium=clashwallcom)                | :green_circle:    | :white_check_mark:       | :white_check_mark:     | :white_check_mark:     | :white_check_mark:   | :white_check_mark:       | [官方](https://github.com/hiddify/hiddify-app/releases) | [教程](https://gethiddify.org/?utm_source=github&utm_medium=clashwallcom) |
-| [Sparkle](https://getsparkle.org/?utm_source=github&utm_medium=clashwallcom)                | :green_circle:    | :white_check_mark:       | :white_check_mark:     | :white_check_mark:     | :x:   | :x:       | [官方](https://github.com/xishang0128/sparkle/releases) | [教程](https://getsparkle.org/?utm_source=github&utm_medium=clashwallcom) |
-
-## :memo: Clash节点资源
-
-### 扬帆云
-- **节点特色**：年付低至10元/月！高速IPLC专线机场，晚高峰不限速，解锁全球流媒体及AI工具！
-- **优惠购买**：[优惠购买链接](https://clashwall-github.affout.com/yangfanyun/)
-
-### 疾风云
-- **节点特色**：年付低至9元/月！便宜IPLC专线机场，晚高峰不卡，完美解锁ChatGPT及流媒体！
-- **优惠购买**：[优惠购买链接](https://clashwall-github.affout.com/jfcloud/)
-
-### 大哥云
-- **节点特色**：年付低至7元/月！5年稳定老牌机场，国内高速中转隧道，解锁流媒体及ChatGPT工具！
-- **优惠购买**：[优惠购买链接](https://clashwall-github.affout.com/dageyun/)
-
-### 龙猫云
-- **节点特色**：年付低至15元/月！高品质IPLC高速专线加密隧道，解锁流媒体及ChatGPT等各类AI！
-- **优惠购买**：[优惠购买链接](https://clashwall-github.affout.com/totorocloud/)
-
-### 肥猫云
-- **节点特色**：年付低至6元/月！全专线中转隧道，高速大带宽不限设备数！高峰时段流媒体4K秒开！
-- **优惠购买**：[优惠购买链接](https://clashwall-github.affout.com/fatcatcloud/)
+## 节点 / 机场
+1. 扬帆云 — 年付低至10元/月。IPLC专线机场，晚高峰不限速，解锁全球流媒体及AI工具。（[入口](https://clashwall-github.affout.com/yangfanyun/)）
+2. 疾风云 — 年付低至9元/月。便宜IPLC专线机场，晚高峰不卡，能解锁ChatGPT及流媒体。（[入口](https://clashwall-github.affout.com/jfcloud/)）
+3. 大哥云 — 年付低至7元/月。5年稳定老牌机场，国内中转隧道，解锁流媒体及ChatGPT工具。（[入口](https://clashwall-github.affout.com/dageyun/)）
+4. 龙猫云 — 年付低至15元/月。高品质IPLC专线加密隧道，解锁流媒体及ChatGPT等各类AI。（[入口](https://clashwall-github.affout.com/totorocloud/)）
+5. 肥猫云 — 年付低至6元/月。全专线中转隧道，大带宽不限设备数。高峰时段流媒体4K秒开。（[入口](https://clashwall-github.affout.com/fatcatcloud/)）
